@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="40" passed="40" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T23:13:00 EST" name="YouTube Testing Suite" finished-at="2026-12-01T23:25:50 EST" duration-ms="769731">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T23:13:00 EST" name="Class 1 - Search Tests" finished-at="2026-12-01T23:14:06 EST" duration-ms="66378">
+      <class name="SearchTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:00 EST" name="setup" finished-at="2026-12-01T23:13:05 EST" duration-ms="5332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:05 EST" name="openYouTube" finished-at="2026-12-01T23:13:13 EST" duration-ms="7460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testValidSearch()[pri:1, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:13 EST" name="testValidSearch" finished-at="2026-12-01T23:13:21 EST" duration-ms="7933" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidSearch -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:21 EST" name="openYouTube" finished-at="2026-12-01T23:13:27 EST" duration-ms="5669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSpecificVideoSearch()[pri:2, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:27 EST" name="testSpecificVideoSearch" finished-at="2026-12-01T23:13:33 EST" duration-ms="6657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSpecificVideoSearch -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:33 EST" name="openYouTube" finished-at="2026-12-01T23:13:39 EST" duration-ms="5309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testChannelSearch()[pri:3, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:39 EST" name="testChannelSearch" finished-at="2026-12-01T23:13:46 EST" duration-ms="7085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChannelSearch -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:46 EST" name="openYouTube" finished-at="2026-12-01T23:13:51 EST" duration-ms="5238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testBlankSearch()[pri:4, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:51 EST" name="testBlankSearch" finished-at="2026-12-01T23:13:55 EST" duration-ms="4535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBlankSearch -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:13:55 EST" name="openYouTube" finished-at="2026-12-01T23:14:00 EST" duration-ms="4981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSpecialCharacterSearch()[pri:5, instance:SearchTests@515c6049]" started-at="2026-12-01T23:14:00 EST" name="testSpecialCharacterSearch" finished-at="2026-12-01T23:14:05 EST" duration-ms="4678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSpecialCharacterSearch -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:SearchTests@515c6049]" started-at="2026-12-01T23:14:05 EST" name="teardown" finished-at="2026-12-01T23:14:06 EST" duration-ms="1251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- SearchTests -->
+    </test> <!-- Class 1 - Search Tests -->
+    <test started-at="2026-12-01T23:14:06 EST" name="Class 2 - Video Playback Tests" finished-at="2026-12-01T23:15:32 EST" duration-ms="85781">
+      <class name="VideoPlaybackTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:06 EST" name="setup" finished-at="2026-12-01T23:14:08 EST" duration-ms="1752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:08 EST" name="openVideo" finished-at="2026-12-01T23:14:19 EST" duration-ms="10880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testVideoPlayback()[pri:1, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:19 EST" name="testVideoPlayback" finished-at="2026-12-01T23:14:25 EST" duration-ms="6291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVideoPlayback -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:25 EST" name="openVideo" finished-at="2026-12-01T23:14:40 EST" duration-ms="14833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testPauseVideo()[pri:2, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:40 EST" name="testPauseVideo" finished-at="2026-12-01T23:14:47 EST" duration-ms="6505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPauseVideo -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:47 EST" name="openVideo" finished-at="2026-12-01T23:14:54 EST" duration-ms="7395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testResumeVideo()[pri:3, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:14:54 EST" name="testResumeVideo" finished-at="2026-12-01T23:15:01 EST" duration-ms="6617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResumeVideo -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:15:01 EST" name="openVideo" finished-at="2026-12-01T23:15:08 EST" duration-ms="7509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testSeekVideo()[pri:4, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:15:08 EST" name="testSeekVideo" finished-at="2026-12-01T23:15:15 EST" duration-ms="7008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSeekVideo -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:15:15 EST" name="openVideo" finished-at="2026-12-01T23:15:23 EST" duration-ms="8051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testMuteAndUnmute()[pri:5, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:15:23 EST" name="testMuteAndUnmute" finished-at="2026-12-01T23:15:31 EST" duration-ms="7607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMuteAndUnmute -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:VideoPlaybackTests@710f4dc7]" started-at="2026-12-01T23:15:31 EST" name="teardown" finished-at="2026-12-01T23:15:32 EST" duration-ms="1307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- VideoPlaybackTests -->
+    </test> <!-- Class 2 - Video Playback Tests -->
+    <test started-at="2026-12-01T23:15:32 EST" name="Class 3 - Video Settings Tests" finished-at="2026-12-01T23:17:40 EST" duration-ms="127968">
+      <class name="VideoSettingsTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:15:32 EST" name="setup" finished-at="2026-12-01T23:15:34 EST" duration-ms="1873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:15:34 EST" name="openVideo" finished-at="2026-12-01T23:15:43 EST" duration-ms="8554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testPlaybackSpeed()[pri:1, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:15:43 EST" name="testPlaybackSpeed" finished-at="2026-12-01T23:15:54 EST" duration-ms="11672" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPlaybackSpeed -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:15:54 EST" name="openVideo" finished-at="2026-12-01T23:16:09 EST" duration-ms="14796" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testVideoQuality()[pri:2, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:16:09 EST" name="testVideoQuality" finished-at="2026-12-01T23:16:29 EST" duration-ms="19888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVideoQuality -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:16:29 EST" name="openVideo" finished-at="2026-12-01T23:16:42 EST" duration-ms="13121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testVolumeAdjustment()[pri:3, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:16:42 EST" name="testVolumeAdjustment" finished-at="2026-12-01T23:16:51 EST" duration-ms="8415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVolumeAdjustment -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:16:51 EST" name="openVideo" finished-at="2026-12-01T23:17:03 EST" duration-ms="12862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testFullscreen()[pri:4, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:17:03 EST" name="testFullscreen" finished-at="2026-12-01T23:17:12 EST" duration-ms="8804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFullscreen -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:17:12 EST" name="openVideo" finished-at="2026-12-01T23:17:31 EST" duration-ms="18787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testTheaterMode()[pri:5, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:17:31 EST" name="testTheaterMode" finished-at="2026-12-01T23:17:39 EST" duration-ms="7872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTheaterMode -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:VideoSettingsTests@bccb269]" started-at="2026-12-01T23:17:39 EST" name="teardown" finished-at="2026-12-01T23:17:40 EST" duration-ms="1289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- VideoSettingsTests -->
+    </test> <!-- Class 3 - Video Settings Tests -->
+    <test started-at="2026-12-01T23:17:40 EST" name="Class 4 - Video Information Tests" finished-at="2026-12-01T23:19:09 EST" duration-ms="89217">
+      <class name="VideoInformationTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:17:40 EST" name="setup" finished-at="2026-12-01T23:17:42 EST" duration-ms="1635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:17:42 EST" name="openVideo" finished-at="2026-12-01T23:17:49 EST" duration-ms="7584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testVideoTitle()[pri:1, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:17:49 EST" name="testVideoTitle" finished-at="2026-12-01T23:17:56 EST" duration-ms="6470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVideoTitle -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:17:56 EST" name="openVideo" finished-at="2026-12-01T23:18:06 EST" duration-ms="9703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testExpandDescription()[pri:2, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:18:06 EST" name="testExpandDescription" finished-at="2026-12-01T23:18:14 EST" duration-ms="8283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExpandDescription -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:18:14 EST" name="openVideo" finished-at="2026-12-01T23:18:23 EST" duration-ms="9293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testCollapseDescription()[pri:3, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:18:23 EST" name="testCollapseDescription" finished-at="2026-12-01T23:18:34 EST" duration-ms="10813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCollapseDescription -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:18:34 EST" name="openVideo" finished-at="2026-12-01T23:18:43 EST" duration-ms="9096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testShareDialog()[pri:4, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:18:43 EST" name="testShareDialog" finished-at="2026-12-01T23:18:52 EST" duration-ms="8390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testShareDialog -->
+        <test-method is-config="true" signature="openVideo()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:18:52 EST" name="openVideo" finished-at="2026-12-01T23:19:00 EST" duration-ms="8487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openVideo -->
+        <test-method signature="testShareLink()[pri:5, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:19:00 EST" name="testShareLink" finished-at="2026-12-01T23:19:08 EST" duration-ms="8148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testShareLink -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:VideoInformationTests@445b295b]" started-at="2026-12-01T23:19:08 EST" name="teardown" finished-at="2026-12-01T23:19:09 EST" duration-ms="1285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- VideoInformationTests -->
+    </test> <!-- Class 4 - Video Information Tests -->
+    <test started-at="2026-12-01T23:19:09 EST" name="Class 5 - Channel Tests" finished-at="2026-12-01T23:20:31 EST" duration-ms="81078">
+      <class name="ChannelTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:09 EST" name="setup" finished-at="2026-12-01T23:19:11 EST" duration-ms="1913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:11 EST" name="openYouTube" finished-at="2026-12-01T23:19:15 EST" duration-ms="3981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testOpenChannel()[pri:1, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:15 EST" name="testOpenChannel" finished-at="2026-12-01T23:19:26 EST" duration-ms="10492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenChannel -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:26 EST" name="openYouTube" finished-at="2026-12-01T23:19:29 EST" duration-ms="3393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testChannelDescription()[pri:2, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:29 EST" name="testChannelDescription" finished-at="2026-12-01T23:19:41 EST" duration-ms="12053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChannelDescription -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:41 EST" name="openYouTube" finished-at="2026-12-01T23:19:46 EST" duration-ms="4407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testVideosTab()[pri:3, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:46 EST" name="testVideosTab" finished-at="2026-12-01T23:19:59 EST" duration-ms="12818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVideosTab -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:19:59 EST" name="openYouTube" finished-at="2026-12-01T23:20:02 EST" duration-ms="3471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testPlaylistsTab()[pri:4, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:20:02 EST" name="testPlaylistsTab" finished-at="2026-12-01T23:20:14 EST" duration-ms="12118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPlaylistsTab -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:20:14 EST" name="openYouTube" finished-at="2026-12-01T23:20:17 EST" duration-ms="2996" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testShortsTab()[pri:5, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:20:17 EST" name="testShortsTab" finished-at="2026-12-01T23:20:29 EST" duration-ms="12090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testShortsTab -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:ChannelTests@6a2b953e]" started-at="2026-12-01T23:20:29 EST" name="teardown" finished-at="2026-12-01T23:20:31 EST" duration-ms="1327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- ChannelTests -->
+    </test> <!-- Class 5 - Channel Tests -->
+    <test started-at="2026-12-01T23:20:31 EST" name="Class 6 - Authentication Tests" finished-at="2026-12-01T23:22:02 EST" duration-ms="91120">
+      <class name="AuthenticationTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:20:31 EST" name="setup" finished-at="2026-12-01T23:20:32 EST" duration-ms="1725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:20:32 EST" name="openYouTube" finished-at="2026-12-01T23:20:36 EST" duration-ms="3901" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSignInNavigation()[pri:1, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:20:36 EST" name="testSignInNavigation" finished-at="2026-12-01T23:20:45 EST" duration-ms="8736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSignInNavigation -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:20:45 EST" name="openYouTube" finished-at="2026-12-01T23:20:50 EST" duration-ms="5021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testEmptyEmail()[pri:2, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:20:50 EST" name="testEmptyEmail" finished-at="2026-12-01T23:21:01 EST" duration-ms="10952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyEmail -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:21:01 EST" name="openYouTube" finished-at="2026-12-01T23:21:05 EST" duration-ms="4396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testInvalidEmail()[pri:3, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:21:05 EST" name="testInvalidEmail" finished-at="2026-12-01T23:21:17 EST" duration-ms="11867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmail -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:21:17 EST" name="openYouTube" finished-at="2026-12-01T23:21:21 EST" duration-ms="4216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSignedOutLike()[pri:4, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:21:21 EST" name="testSignedOutLike" finished-at="2026-12-01T23:21:40 EST" duration-ms="18719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSignedOutLike -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:21:40 EST" name="openYouTube" finished-at="2026-12-01T23:21:45 EST" duration-ms="4843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSignedOutSubscribe()[pri:5, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:21:45 EST" name="testSignedOutSubscribe" finished-at="2026-12-01T23:22:00 EST" duration-ms="15352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSignedOutSubscribe -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:AuthenticationTests@757acd7b]" started-at="2026-12-01T23:22:00 EST" name="teardown" finished-at="2026-12-01T23:22:02 EST" duration-ms="1357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- AuthenticationTests -->
+    </test> <!-- Class 6 - Authentication Tests -->
+    <test started-at="2026-12-01T23:22:02 EST" name="Class 7 - Navigation Tests" finished-at="2026-12-01T23:23:31 EST" duration-ms="88962">
+      <class name="NavigationTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:02 EST" name="setup" finished-at="2026-12-01T23:22:03 EST" duration-ms="1706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:03 EST" name="openYouTube" finished-at="2026-12-01T23:22:09 EST" duration-ms="5661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testHomeNavigation()[pri:1, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:09 EST" name="testHomeNavigation" finished-at="2026-12-01T23:22:24 EST" duration-ms="14674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHomeNavigation -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:24 EST" name="openYouTube" finished-at="2026-12-01T23:22:28 EST" duration-ms="4107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testShortsNavigation()[pri:2, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:28 EST" name="testShortsNavigation" finished-at="2026-12-01T23:22:38 EST" duration-ms="10020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testShortsNavigation -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:38 EST" name="openYouTube" finished-at="2026-12-01T23:22:45 EST" duration-ms="7407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSidebarToggle()[pri:3, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:45 EST" name="testSidebarToggle" finished-at="2026-12-01T23:22:55 EST" duration-ms="9817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSidebarToggle -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:22:55 EST" name="openYouTube" finished-at="2026-12-01T23:23:02 EST" duration-ms="7362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testSignedOutHistory()[pri:4, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:23:02 EST" name="testSignedOutHistory" finished-at="2026-12-01T23:23:11 EST" duration-ms="8719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSignedOutHistory -->
+        <test-method is-config="true" signature="openYouTube()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:23:11 EST" name="openYouTube" finished-at="2026-12-01T23:23:15 EST" duration-ms="3986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openYouTube -->
+        <test-method signature="testBackNavigation()[pri:5, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:23:15 EST" name="testBackNavigation" finished-at="2026-12-01T23:23:29 EST" duration-ms="13958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBackNavigation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:NavigationTests@2e1d27ba]" started-at="2026-12-01T23:23:29 EST" name="teardown" finished-at="2026-12-01T23:23:31 EST" duration-ms="1518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- NavigationTests -->
+    </test> <!-- Class 7 - Navigation Tests -->
+    <test started-at="2026-12-01T23:23:31 EST" name="Class 8 - End-to-End Tests" finished-at="2026-12-01T23:25:50 EST" duration-ms="138956">
+      <class name="EndToEndTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:23:31 EST" name="setup" finished-at="2026-12-01T23:23:33 EST" duration-ms="1811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchAndWatch()[pri:1, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:23:33 EST" name="testSearchAndWatch" finished-at="2026-12-01T23:24:18 EST" duration-ms="45238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchAndWatch -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:18 EST" name="teardown" finished-at="2026-12-01T23:24:19 EST" duration-ms="1267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:19 EST" name="setup" finished-at="2026-12-01T23:24:20 EST" duration-ms="1338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchAndOpenChannel()[pri:2, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:20 EST" name="testSearchAndOpenChannel" finished-at="2026-12-01T23:24:37 EST" duration-ms="16148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchAndOpenChannel -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:37 EST" name="teardown" finished-at="2026-12-01T23:24:37 EST" duration-ms="942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:37 EST" name="setup" finished-at="2026-12-01T23:24:39 EST" duration-ms="1594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testWatchAndChangeSettings()[pri:3, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:39 EST" name="testWatchAndChangeSettings" finished-at="2026-12-01T23:24:58 EST" duration-ms="19135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWatchAndChangeSettings -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:58 EST" name="teardown" finished-at="2026-12-01T23:24:59 EST" duration-ms="966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:24:59 EST" name="setup" finished-at="2026-12-01T23:25:01 EST" duration-ms="1717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testWatchAndShare()[pri:4, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:25:01 EST" name="testWatchAndShare" finished-at="2026-12-01T23:25:17 EST" duration-ms="15823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWatchAndShare -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:25:17 EST" name="teardown" finished-at="2026-12-01T23:25:18 EST" duration-ms="1221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:25:18 EST" name="setup" finished-at="2026-12-01T23:25:20 EST" duration-ms="2114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCompleteNavigationWorkflow()[pri:5, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:25:20 EST" name="testCompleteNavigationWorkflow" finished-at="2026-12-01T23:25:48 EST" duration-ms="28163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteNavigationWorkflow -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:EndToEndTests@61386958]" started-at="2026-12-01T23:25:48 EST" name="teardown" finished-at="2026-12-01T23:25:50 EST" duration-ms="1460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- EndToEndTests -->
+    </test> <!-- Class 8 - End-to-End Tests -->
+  </suite> <!-- YouTube Testing Suite -->
+</testng-results>

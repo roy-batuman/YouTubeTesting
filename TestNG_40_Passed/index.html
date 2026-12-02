@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-YouTube_Testing_Suite" class="navigator-link">
+              <span class="suite-name border-passed">YouTube Testing Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-YouTube_Testing_Suite" class="navigator-link ">
+                    <span>C:\Users\royba\IdeaProjects\YouTubeTesting\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-YouTube_Testing_Suite" class="navigator-link ">
+                    <span class="test-stats">8 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-YouTube_Testing_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-YouTube_Testing_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-YouTube_Testing_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-YouTube_Testing_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-YouTube_Testing_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">40 methods,   40 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-YouTube_Testing_Suite" class="hide-methods passed suite-YouTube_Testing_Suite"> (hide)</a> <!-- hide-methods passed suite-YouTube_Testing_Suite -->
+                      <a href="#" panel-name="suite-YouTube_Testing_Suite" class="show-methods passed suite-YouTube_Testing_Suite"> (show)</a> <!-- show-methods passed suite-YouTube_Testing_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-YouTube_Testing_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="NavigationTests" class="method navigator-link" hash-for-method="testBackNavigation">testBackNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="SearchTests" class="method navigator-link" hash-for-method="testBlankSearch">testBlankSearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="ChannelTests" class="method navigator-link" hash-for-method="testChannelDescription">testChannelDescription</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="SearchTests" class="method navigator-link" hash-for-method="testChannelSearch">testChannelSearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoInformationTests" class="method navigator-link" hash-for-method="testCollapseDescription">testCollapseDescription</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="EndToEndTests" class="method navigator-link" hash-for-method="testCompleteNavigationWorkflow">testCompleteNavigationWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="AuthenticationTests" class="method navigator-link" hash-for-method="testEmptyEmail">testEmptyEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoInformationTests" class="method navigator-link" hash-for-method="testExpandDescription">testExpandDescription</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoSettingsTests" class="method navigator-link" hash-for-method="testFullscreen">testFullscreen</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="NavigationTests" class="method navigator-link" hash-for-method="testHomeNavigation">testHomeNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="AuthenticationTests" class="method navigator-link" hash-for-method="testInvalidEmail">testInvalidEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoPlaybackTests" class="method navigator-link" hash-for-method="testMuteAndUnmute">testMuteAndUnmute</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="ChannelTests" class="method navigator-link" hash-for-method="testOpenChannel">testOpenChannel</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoPlaybackTests" class="method navigator-link" hash-for-method="testPauseVideo">testPauseVideo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoSettingsTests" class="method navigator-link" hash-for-method="testPlaybackSpeed">testPlaybackSpeed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="ChannelTests" class="method navigator-link" hash-for-method="testPlaylistsTab">testPlaylistsTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoPlaybackTests" class="method navigator-link" hash-for-method="testResumeVideo">testResumeVideo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="EndToEndTests" class="method navigator-link" hash-for-method="testSearchAndOpenChannel">testSearchAndOpenChannel</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="EndToEndTests" class="method navigator-link" hash-for-method="testSearchAndWatch">testSearchAndWatch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoPlaybackTests" class="method navigator-link" hash-for-method="testSeekVideo">testSeekVideo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoInformationTests" class="method navigator-link" hash-for-method="testShareDialog">testShareDialog</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoInformationTests" class="method navigator-link" hash-for-method="testShareLink">testShareLink</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="NavigationTests" class="method navigator-link" hash-for-method="testShortsNavigation">testShortsNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="ChannelTests" class="method navigator-link" hash-for-method="testShortsTab">testShortsTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="NavigationTests" class="method navigator-link" hash-for-method="testSidebarToggle">testSidebarToggle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="AuthenticationTests" class="method navigator-link" hash-for-method="testSignInNavigation">testSignInNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="NavigationTests" class="method navigator-link" hash-for-method="testSignedOutHistory">testSignedOutHistory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="AuthenticationTests" class="method navigator-link" hash-for-method="testSignedOutLike">testSignedOutLike</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="AuthenticationTests" class="method navigator-link" hash-for-method="testSignedOutSubscribe">testSignedOutSubscribe</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="SearchTests" class="method navigator-link" hash-for-method="testSpecialCharacterSearch">testSpecialCharacterSearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="SearchTests" class="method navigator-link" hash-for-method="testSpecificVideoSearch">testSpecificVideoSearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoSettingsTests" class="method navigator-link" hash-for-method="testTheaterMode">testTheaterMode</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="SearchTests" class="method navigator-link" hash-for-method="testValidSearch">testValidSearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoPlaybackTests" class="method navigator-link" hash-for-method="testVideoPlayback">testVideoPlayback</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoSettingsTests" class="method navigator-link" hash-for-method="testVideoQuality">testVideoQuality</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoInformationTests" class="method navigator-link" hash-for-method="testVideoTitle">testVideoTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="ChannelTests" class="method navigator-link" hash-for-method="testVideosTab">testVideosTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="VideoSettingsTests" class="method navigator-link" hash-for-method="testVolumeAdjustment">testVolumeAdjustment</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="EndToEndTests" class="method navigator-link" hash-for-method="testWatchAndChangeSettings">testWatchAndChangeSettings</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-YouTube_Testing_Suite" title="EndToEndTests" class="method navigator-link" hash-for-method="testWatchAndShare">testWatchAndShare</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-YouTube_Testing_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-YouTube_Testing_Suite" class="panel YouTube_Testing_Suite">
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">SearchTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBlankSearch">
+                  </a> <!-- testBlankSearch -->
+                  <span class="method-name">testBlankSearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testChannelSearch">
+                  </a> <!-- testChannelSearch -->
+                  <span class="method-name">testChannelSearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSpecialCharacterSearch">
+                  </a> <!-- testSpecialCharacterSearch -->
+                  <span class="method-name">testSpecialCharacterSearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSpecificVideoSearch">
+                  </a> <!-- testSpecificVideoSearch -->
+                  <span class="method-name">testSpecificVideoSearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidSearch">
+                  </a> <!-- testValidSearch -->
+                  <span class="method-name">testValidSearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">EndToEndTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCompleteNavigationWorkflow">
+                  </a> <!-- testCompleteNavigationWorkflow -->
+                  <span class="method-name">testCompleteNavigationWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSearchAndOpenChannel">
+                  </a> <!-- testSearchAndOpenChannel -->
+                  <span class="method-name">testSearchAndOpenChannel</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSearchAndWatch">
+                  </a> <!-- testSearchAndWatch -->
+                  <span class="method-name">testSearchAndWatch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWatchAndChangeSettings">
+                  </a> <!-- testWatchAndChangeSettings -->
+                  <span class="method-name">testWatchAndChangeSettings</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWatchAndShare">
+                  </a> <!-- testWatchAndShare -->
+                  <span class="method-name">testWatchAndShare</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">VideoPlaybackTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMuteAndUnmute">
+                  </a> <!-- testMuteAndUnmute -->
+                  <span class="method-name">testMuteAndUnmute</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPauseVideo">
+                  </a> <!-- testPauseVideo -->
+                  <span class="method-name">testPauseVideo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testResumeVideo">
+                  </a> <!-- testResumeVideo -->
+                  <span class="method-name">testResumeVideo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSeekVideo">
+                  </a> <!-- testSeekVideo -->
+                  <span class="method-name">testSeekVideo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testVideoPlayback">
+                  </a> <!-- testVideoPlayback -->
+                  <span class="method-name">testVideoPlayback</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">AuthenticationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyEmail">
+                  </a> <!-- testEmptyEmail -->
+                  <span class="method-name">testEmptyEmail</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidEmail">
+                  </a> <!-- testInvalidEmail -->
+                  <span class="method-name">testInvalidEmail</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSignInNavigation">
+                  </a> <!-- testSignInNavigation -->
+                  <span class="method-name">testSignInNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSignedOutLike">
+                  </a> <!-- testSignedOutLike -->
+                  <span class="method-name">testSignedOutLike</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSignedOutSubscribe">
+                  </a> <!-- testSignedOutSubscribe -->
+                  <span class="method-name">testSignedOutSubscribe</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">NavigationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBackNavigation">
+                  </a> <!-- testBackNavigation -->
+                  <span class="method-name">testBackNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHomeNavigation">
+                  </a> <!-- testHomeNavigation -->
+                  <span class="method-name">testHomeNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testShortsNavigation">
+                  </a> <!-- testShortsNavigation -->
+                  <span class="method-name">testShortsNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSidebarToggle">
+                  </a> <!-- testSidebarToggle -->
+                  <span class="method-name">testSidebarToggle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSignedOutHistory">
+                  </a> <!-- testSignedOutHistory -->
+                  <span class="method-name">testSignedOutHistory</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">VideoSettingsTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFullscreen">
+                  </a> <!-- testFullscreen -->
+                  <span class="method-name">testFullscreen</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPlaybackSpeed">
+                  </a> <!-- testPlaybackSpeed -->
+                  <span class="method-name">testPlaybackSpeed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTheaterMode">
+                  </a> <!-- testTheaterMode -->
+                  <span class="method-name">testTheaterMode</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testVideoQuality">
+                  </a> <!-- testVideoQuality -->
+                  <span class="method-name">testVideoQuality</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testVolumeAdjustment">
+                  </a> <!-- testVolumeAdjustment -->
+                  <span class="method-name">testVolumeAdjustment</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">VideoInformationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCollapseDescription">
+                  </a> <!-- testCollapseDescription -->
+                  <span class="method-name">testCollapseDescription</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testExpandDescription">
+                  </a> <!-- testExpandDescription -->
+                  <span class="method-name">testExpandDescription</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testShareDialog">
+                  </a> <!-- testShareDialog -->
+                  <span class="method-name">testShareDialog</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testShareLink">
+                  </a> <!-- testShareLink -->
+                  <span class="method-name">testShareLink</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testVideoTitle">
+                  </a> <!-- testVideoTitle -->
+                  <span class="method-name">testVideoTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+          <div class="suite-YouTube_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">ChannelTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testChannelDescription">
+                  </a> <!-- testChannelDescription -->
+                  <span class="method-name">testChannelDescription</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testOpenChannel">
+                  </a> <!-- testOpenChannel -->
+                  <span class="method-name">testOpenChannel</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPlaylistsTab">
+                  </a> <!-- testPlaylistsTab -->
+                  <span class="method-name">testPlaylistsTab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testShortsTab">
+                  </a> <!-- testShortsTab -->
+                  <span class="method-name">testShortsTab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testVideosTab">
+                  </a> <!-- testVideosTab -->
+                  <span class="method-name">testVideosTab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-YouTube_Testing_Suite-class-passed -->
+        </div> <!-- panel YouTube_Testing_Suite -->
+        <div panel-name="test-xml-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\royba\IdeaProjects\YouTubeTesting\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;YouTube Testing Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 1 - Search Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;SearchTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 1 - Search Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 2 - Video Playback Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;VideoPlaybackTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 2 - Video Playback Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 3 - Video Settings Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;VideoSettingsTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 3 - Video Settings Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 4 - Video Information Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;VideoInformationTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 4 - Video Information Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 5 - Channel Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;ChannelTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 5 - Channel Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 6 - Authentication Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;AuthenticationTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 6 - Authentication Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 7 - Navigation Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;NavigationTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 7 - Navigation Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Class 8 - End-to-End Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;EndToEndTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Class 8 - End-to-End Tests --&gt;
+&lt;/suite&gt; &lt;!-- YouTube Testing Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for YouTube Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Class 1 - Search Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 2 - Video Playback Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 3 - Video Settings Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 4 - Video Information Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 5 - Channel Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 6 - Authentication Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 7 - Navigation Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Class 8 - End-to-End Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for YouTube Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for YouTube Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_YouTube_Testing_Suite');
+function tableData_YouTube_Testing_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(40);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testSearchAndWatch')
+data.setCell(0, 2, 'EndToEndTests')
+data.setCell(0, 3, 45238);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testCompleteNavigationWorkflow')
+data.setCell(1, 2, 'EndToEndTests')
+data.setCell(1, 3, 28163);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testVideoQuality')
+data.setCell(2, 2, 'VideoSettingsTests')
+data.setCell(2, 3, 19888);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testWatchAndChangeSettings')
+data.setCell(3, 2, 'EndToEndTests')
+data.setCell(3, 3, 19135);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testSignedOutLike')
+data.setCell(4, 2, 'AuthenticationTests')
+data.setCell(4, 3, 18719);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testSearchAndOpenChannel')
+data.setCell(5, 2, 'EndToEndTests')
+data.setCell(5, 3, 16148);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testWatchAndShare')
+data.setCell(6, 2, 'EndToEndTests')
+data.setCell(6, 3, 15823);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testSignedOutSubscribe')
+data.setCell(7, 2, 'AuthenticationTests')
+data.setCell(7, 3, 15352);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testHomeNavigation')
+data.setCell(8, 2, 'NavigationTests')
+data.setCell(8, 3, 14674);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testBackNavigation')
+data.setCell(9, 2, 'NavigationTests')
+data.setCell(9, 3, 13958);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testVideosTab')
+data.setCell(10, 2, 'ChannelTests')
+data.setCell(10, 3, 12818);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testPlaylistsTab')
+data.setCell(11, 2, 'ChannelTests')
+data.setCell(11, 3, 12118);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testShortsTab')
+data.setCell(12, 2, 'ChannelTests')
+data.setCell(12, 3, 12090);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testChannelDescription')
+data.setCell(13, 2, 'ChannelTests')
+data.setCell(13, 3, 12053);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testInvalidEmail')
+data.setCell(14, 2, 'AuthenticationTests')
+data.setCell(14, 3, 11867);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testPlaybackSpeed')
+data.setCell(15, 2, 'VideoSettingsTests')
+data.setCell(15, 3, 11672);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'testEmptyEmail')
+data.setCell(16, 2, 'AuthenticationTests')
+data.setCell(16, 3, 10952);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'testCollapseDescription')
+data.setCell(17, 2, 'VideoInformationTests')
+data.setCell(17, 3, 10813);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testOpenChannel')
+data.setCell(18, 2, 'ChannelTests')
+data.setCell(18, 3, 10492);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'testShortsNavigation')
+data.setCell(19, 2, 'NavigationTests')
+data.setCell(19, 3, 10020);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'testSidebarToggle')
+data.setCell(20, 2, 'NavigationTests')
+data.setCell(20, 3, 9817);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'testFullscreen')
+data.setCell(21, 2, 'VideoSettingsTests')
+data.setCell(21, 3, 8804);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'testSignInNavigation')
+data.setCell(22, 2, 'AuthenticationTests')
+data.setCell(22, 3, 8736);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'testSignedOutHistory')
+data.setCell(23, 2, 'NavigationTests')
+data.setCell(23, 3, 8719);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'testVolumeAdjustment')
+data.setCell(24, 2, 'VideoSettingsTests')
+data.setCell(24, 3, 8415);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'testShareDialog')
+data.setCell(25, 2, 'VideoInformationTests')
+data.setCell(25, 3, 8390);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'testExpandDescription')
+data.setCell(26, 2, 'VideoInformationTests')
+data.setCell(26, 3, 8283);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'testShareLink')
+data.setCell(27, 2, 'VideoInformationTests')
+data.setCell(27, 3, 8148);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'testValidSearch')
+data.setCell(28, 2, 'SearchTests')
+data.setCell(28, 3, 7933);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'testTheaterMode')
+data.setCell(29, 2, 'VideoSettingsTests')
+data.setCell(29, 3, 7872);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'testMuteAndUnmute')
+data.setCell(30, 2, 'VideoPlaybackTests')
+data.setCell(30, 3, 7607);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'testChannelSearch')
+data.setCell(31, 2, 'SearchTests')
+data.setCell(31, 3, 7085);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'testSeekVideo')
+data.setCell(32, 2, 'VideoPlaybackTests')
+data.setCell(32, 3, 7008);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'testSpecificVideoSearch')
+data.setCell(33, 2, 'SearchTests')
+data.setCell(33, 3, 6657);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'testResumeVideo')
+data.setCell(34, 2, 'VideoPlaybackTests')
+data.setCell(34, 3, 6617);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'testPauseVideo')
+data.setCell(35, 2, 'VideoPlaybackTests')
+data.setCell(35, 3, 6505);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'testVideoTitle')
+data.setCell(36, 2, 'VideoInformationTests')
+data.setCell(36, 3, 6470);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'testVideoPlayback')
+data.setCell(37, 2, 'VideoPlaybackTests')
+data.setCell(37, 3, 6291);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'testSpecialCharacterSearch')
+data.setCell(38, 2, 'SearchTests')
+data.setCell(38, 3, 4678);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'testBlankSearch')
+data.setCell(39, 2, 'SearchTests')
+data.setCell(39, 3, 4535);
+window.suiteTableData['YouTube_Testing_Suite']= { tableData: data, tableDiv: 'times-div-YouTube_Testing_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 7 minutes</span>
+              <div id="times-div-YouTube_Testing_Suite">
+              </div> <!-- times-div-YouTube_Testing_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for YouTube Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-YouTube_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">SearchTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">5424 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidSearch</span>
+                <span class="method-start">12888 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">20843 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSpecificVideoSearch</span>
+                <span class="method-start">26513 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">33173 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testChannelSearch</span>
+                <span class="method-start">38483 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">45575 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBlankSearch</span>
+                <span class="method-start">50814 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">55352 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSpecialCharacterSearch</span>
+                <span class="method-start">60334 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">65015 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">VideoPlaybackTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">66432 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">68189 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testVideoPlayback</span>
+                <span class="method-start">79070 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">85364 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPauseVideo</span>
+                <span class="method-start">100198 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">106706 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testResumeVideo</span>
+                <span class="method-start">114101 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">120720 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSeekVideo</span>
+                <span class="method-start">128230 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">135241 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMuteAndUnmute</span>
+                <span class="method-start">143293 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">150903 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">VideoSettingsTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">152228 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">154105 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPlaybackSpeed</span>
+                <span class="method-start">162660 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">174335 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testVideoQuality</span>
+                <span class="method-start">189132 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">209028 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testVolumeAdjustment</span>
+                <span class="method-start">222150 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">230571 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testFullscreen</span>
+                <span class="method-start">243435 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">252242 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testTheaterMode</span>
+                <span class="method-start">271030 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">278904 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">VideoInformationTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">280215 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">281854 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testVideoTitle</span>
+                <span class="method-start">289439 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">295912 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testExpandDescription</span>
+                <span class="method-start">305616 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">313903 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCollapseDescription</span>
+                <span class="method-start">323197 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">334012 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testShareDialog</span>
+                <span class="method-start">343110 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openVideo</span>
+                <span class="method-start">351504 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testShareLink</span>
+                <span class="method-start">359993 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">368144 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">ChannelTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">369446 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">371361 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testOpenChannel</span>
+                <span class="method-start">375343 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">385837 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testChannelDescription</span>
+                <span class="method-start">389231 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">401287 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testVideosTab</span>
+                <span class="method-start">405694 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">418514 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPlaylistsTab</span>
+                <span class="method-start">421986 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">434106 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testShortsTab</span>
+                <span class="method-start">437104 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">449195 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">AuthenticationTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">450554 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">452284 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSignInNavigation</span>
+                <span class="method-start">456186 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">464924 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEmptyEmail</span>
+                <span class="method-start">469946 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">480909 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testInvalidEmail</span>
+                <span class="method-start">485306 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">497179 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSignedOutLike</span>
+                <span class="method-start">501397 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">520118 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSignedOutSubscribe</span>
+                <span class="method-start">524961 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">540313 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">NavigationTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">541687 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">543401 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testHomeNavigation</span>
+                <span class="method-start">549063 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">563739 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testShortsNavigation</span>
+                <span class="method-start">567846 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">577869 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSidebarToggle</span>
+                <span class="method-start">585277 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">595097 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSignedOutHistory</span>
+                <span class="method-start">602461 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">openYouTube</span>
+                <span class="method-start">611182 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testBackNavigation</span>
+                <span class="method-start">615169 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">629128 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">EndToEndTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">630666 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSearchAndWatch</span>
+                <span class="method-start">632478 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">677717 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">678986 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSearchAndOpenChannel</span>
+                <span class="method-start">680324 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">696473 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">697417 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWatchAndChangeSettings</span>
+                <span class="method-start">699012 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">718147 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">719115 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWatchAndShare</span>
+                <span class="method-start">720833 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">736656 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">737879 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCompleteNavigationWorkflow</span>
+                <span class="method-start">739994 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">768159 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
