@@ -77,7 +77,3 @@ different Selenium locators to handle these issues.
 Since YouTube is a live website, execution times and
 test results may vary between runs.
 
-
-- Improve test execution time and reliability.
-- Add tests for signed-in users and playlist management.
-- Test YouTube on additional browsers.
