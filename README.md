@@ -63,7 +63,7 @@ the following results:
 | Skipped | 0 |
 | Pass Rate | 100% |
 
-Execution Time: 11 minutes and 23 seconds.
+Execution Time: 12 minutes and 54 seconds.
 
 ## Challenges
 
